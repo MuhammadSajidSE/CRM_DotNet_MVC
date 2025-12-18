@@ -1,0 +1,46 @@
+﻿@* Partial View: _OrganizationRegistration.cshtml *@
+@* Make sure Bootstrap CSS & JS are included in your _Layout.cshtml *@
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+            <div class="card shadow-lg rounded-4 p-4">
+                <h3 class="card-title text-center mb-4">Register Organization</h3>
+
+                <form id="organizationregistrationform" method="post" action="/">
+
+                    <!-- Organization Name -->
+                    <div class="mb-3">
+                        <label for="organizationname" class="form-label">Organization Name</label>
+                        <input type="text" class="form-control" id="organizationname" name="organizationname" placeholder="Enter organization name" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Organization Email</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter email" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Enter password" required>
+                    </div>
+
+                    <!-- Working Type -->
+                    <div class="mb-3">
+                        <label for="working" class="form-label">Working Type</label>
+                        <input type="text" class="form-control" id="working" name="working" placeholder="Enter working type">
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <a id="goLogin" class="btn btn-link">Go to Login</a>
+                        <button type="submit" class="btn btn-primary">Register</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,43 @@
+﻿@* Partial View: _EmployeeLogin.cshtml *@
+@* Make sure Bootstrap CSS & JS are included in your _Layout.cshtml *@
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-5 col-md-7">
+            <div class="card shadow-lg rounded-4 p-4">
+                <h3 class="card-title text-center mb-4">Employee Login</h3>
+
+                <form id="loginform" method="post" action="/">
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter email" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Enter password" required>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="d-grid mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg">Login</button>
+                    </div>
+
+                    <!-- Optional Links -->
+                    <div class="text-center mt-3">
+                        <a href="#" class="btn btn-link">Forgot Password?</a>
+                    </div>
+
+                    <!-- Register Buttons -->
+                    <div class="text-center mt-3">
+                        <a href="#" class="btn btn-outline-success me-2" id="gotoRegisterEmployee">Register Employee</a>
+                        <a href="#" class="btn btn-outline-info" id="gotoRegisterOrganization">Register Organization</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
