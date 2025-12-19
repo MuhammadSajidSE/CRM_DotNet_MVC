@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace CRM_DotNet_MVC.Controllers
+namespace PersonalCRM.Controllers
 {
     public class AccountController : Controller
     {
@@ -8,20 +8,24 @@ namespace CRM_DotNet_MVC.Controllers
         {
             return View();
         }
-
-        public IActionResult OrganizationReistration()
+        public IActionResult SignupEmployee()
         {
-            return PartialView("_registrationorganization");
+            return PartialView("_signupEmployee");
         }
-
+        public IActionResult SignupOrganization()
+        {
+            return PartialView("_signupOrganization");
+        }
         public IActionResult Login()
         {
-            return PartialView("_loginpartial");
+            return PartialView("_login");
         }
 
-        public IActionResult EmployeeRegistration()
+        [HttpPost]
+        public IActionResult Logout()
         {
-            return PartialView("_signupemployeepartial");
+            HttpContext.Session.Clear();
+            return Ok(); 
         }
     }
 }

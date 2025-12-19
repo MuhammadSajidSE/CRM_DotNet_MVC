@@ -3,8 +3,128 @@
   "WorkspaceRootPath": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\projectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\projectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\crm_dotnet_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\crm_dotnet_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\organization\\_orgainzationhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\organization\\_orgainzationhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\organization\\_detailproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\organization\\_detailproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\organization\\_allproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\organization\\_allproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\employee\\_attendence.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\employee\\_attendence.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\employee\\_employeehome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\employee\\_employeehome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\views\\account\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -25,22 +145,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|d:\\sajidinternship\\dotnet\\mvc\\crm_dotnet_mvc\\crm_dotnet_mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F495139D-C0BB-4A53-8CCD-35F86278C6ED}|CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj|solutionrelative:crm_dotnet_mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -55,19 +159,409 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "20251219145150_Fix.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219145150_Fix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:51:50.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251219145004_FixEm.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219145004_FixEm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:50:04.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251219144830_FixEmp.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219144830_FixEmp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:48:30.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAIwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:35:28.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Employee.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Employee.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Employee.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:41:30.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251219144306_FixEmployee.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219144306_FixEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:43:06.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Organization.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Organization.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Organization.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Organization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:41:06.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Owner.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Owner.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Owner.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Owner.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:27:03.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectManager.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ProjectManager.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\ProjectManager.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ProjectManager.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\ProjectManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:27:22.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251219143657_FixEmployeeCas.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219143657_FixEmployeeCas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:36:57.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:21:48.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Project.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Project.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:19:34.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Client.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Client.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:21:36.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251219142105_databasehasbeense.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Migrations\\20251219142105_databasehasbeense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:21:06.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Program.cs",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Program.cs",
               "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Program.cs",
               "RelativeToolTip": "CRM_DotNet_MVC\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T13:07:57.587Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 16,
+              "Title": "CRM_DotNet_MVC",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj",
+              "RelativeToolTip": "CRM_DotNet_MVC\\CRM_DotNet_MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-19T14:00:02.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\appsettings.json",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\appsettings.json",
+              "RelativeToolTip": "CRM_DotNet_MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T13:52:28.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Task.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Task.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Task.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Task.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:19:17.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrganizationController.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\OrganizationController.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Controllers\\OrganizationController.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\OrganizationController.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Controllers\\OrganizationController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:40:20.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_DetailProject.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_DetailProject.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Organization\\_DetailProject.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_DetailProject.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Organization\\_DetailProject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:40:14.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_OrgainzationHome.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_OrgainzationHome.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Organization\\_OrgainzationHome.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_OrgainzationHome.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Organization\\_OrgainzationHome.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAIBJwE8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:28:48.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Allproject.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_Allproject.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Organization\\_Allproject.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Organization\\_Allproject.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Organization\\_Allproject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:39:47.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Attendence.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Employee\\_Attendence.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Employee\\_Attendence.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Employee\\_Attendence.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Employee\\_Attendence.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:37:38.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_EmployeeHome.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Employee\\_EmployeeHome.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Employee\\_EmployeeHome.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Employee\\_EmployeeHome.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Employee\\_EmployeeHome.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAIBJwFgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:28:00.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:26:02.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:24:21.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:24:19.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:23:55.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:23:50.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:23:48.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CRM_DotNet_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:22:41.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
               "Title": "_signupemployeepartial.cshtml",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Account\\_signupemployeepartial.cshtml",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Account\\_signupemployeepartial.cshtml",
@@ -80,7 +574,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 32,
               "Title": "_registrationorganization.cshtml",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Account\\_registrationorganization.cshtml",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Account\\_registrationorganization.cshtml",
@@ -93,20 +587,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 31,
               "Title": "_loginpartial.cshtml",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Account\\_loginpartial.cshtml",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Account\\_loginpartial.cshtml",
               "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Account\\_loginpartial.cshtml",
               "RelativeToolTip": "CRM_DotNet_MVC\\Views\\Account\\_loginpartial.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-18T11:45:54.971Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 34,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Views\\Account\\Index.cshtml",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Views\\Account\\Index.cshtml",
@@ -119,7 +613,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 35,
               "Title": "AccountController.cs",
               "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Controllers\\AccountController.cs",
@@ -129,54 +623,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T11:40:31.441Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Employee.cs",
-              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Employee.cs",
-              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Employee.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:41:30.1Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Organization.cs",
-              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Organization.cs",
-              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\Organization.cs",
-              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\Organization.cs",
-              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\Organization.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:41:06.26Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AppDbcontext.cs",
-              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
-              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
-              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
-              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\AppDbcontext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T12:35:28.864Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
-              "RelativeDocumentMoniker": "CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
-              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\CRM_DotNet_MVC\\CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
-              "RelativeToolTip": "CRM_DotNet_MVC\\Models\\ApplicationUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T12:21:48.687Z"
             }
           ]
         }

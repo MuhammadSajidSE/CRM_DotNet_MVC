@@ -20,8 +20,6 @@ namespace CRM_DotNet_MVC.Models
         [Required]
         public TimeSpan StartTime { get; set; }
 
-        [Required]
-        public TimeSpan EndTime { get; set; }
 
         [Phone]
         public string PhoneNumber { get; set; }

@@ -1,0 +1,106 @@
+﻿
+<div class="container-fluid min-vh-100 p-0">
+    <div class="row g-0 min-vh-100">
+        <!-- Sidebar -->
+        <nav class="col-12 col-md-3 col-lg-2 bg-dark text-white p-3 d-flex flex-column">
+            <h5 class="text-center mb-4">Organization</h5>
+
+            <ul class="nav nav-pills flex-column gap-2 mb-auto">
+                <li class="nav-item">
+                    <button class="nav-link active w-100 text-start" id="AllTask">All Tasks</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="AllEmployee">Employees</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="MonthlyProgress">Monthly Progress</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="OrganizationAllPorject">All Project</button>
+                </li>
+            </ul>
+
+            <!-- Logout Button at the bottom -->
+            <div class="mt-auto text-center">
+                <button id="logoutBtn" class="btn btn-danger w-100">Logout</button>
+            </div>
+        </nav>
+
+        <!-- Main content -->
+        <main class="col-12 col-md-9 col-lg-10 bg-light p-4">
+            <div id="OrganizationBody" class="w-100 h-100"></div>
+        </main>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        AllTask();
+    });
+
+    $(document).on("click", "#AllTask", function (e) {
+        e.preventDefault();
+        setActive(this);
+        AllTask();
+    });
+
+    $(document).on("click", "#AllEmployee", function (e) {
+        e.preventDefault();
+        setActive(this);
+        AllEmployee();
+    });
+
+    $(document).on("click", "#MonthlyProgress", function (e) {
+        e.preventDefault();
+        setActive(this);
+        MonthlyProgress();
+    });
+
+    function setActive(btn) {
+        $(".nav-link").removeClass("active");
+        $(btn).addClass("active");
+    }
+
+    function AllTask() {
+        loadData("/Organization/OrganizationAllTask");
+    }
+
+    function AllEmployee() {
+        loadData("/Organization/OrganizationAllEmployee");
+    }
+
+    function MonthlyProgress() {
+        loadData("/Organization/OrganizationMonthlyProgress");
+    }
+        function MonthlyProgress() {
+        loadData("/Organization/OrganizationMonthlyProgress");
+    }
+        function MonthlyProgress() {
+        loadData("/Organization/OrganizationMonthlyProgress");
+    }
+
+    function loadData(url) {
+        $.ajax({
+            url: url,
+            type: "GET",
+            success: function (data) {
+                $("#OrganizationBody").html(data);
+            }
+        });
+    }
+
+    $(document).on("click", "#logoutBtn", function (e) {
+        e.preventDefault();
+        loadLogin()
+    });
+
+    function loadLogin() {
+        $.ajax({
+            url: "/Account/Login",
+            type: "GET",
+            success: function (data) {
+                $("#mainContainer").html(data);
+            }
+        });
+    }
+</script>

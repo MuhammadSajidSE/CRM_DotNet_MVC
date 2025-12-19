@@ -1,22 +1,20 @@
-﻿using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
+﻿using CRM_DotNet_MVC.Models;
+using System.ComponentModel.DataAnnotations;
 
-namespace CRM_DotNet_MVC.Models
+public class Organization
 {
-    public class Organization
-    {
-        [Key]
-        public int Id { get; set; }
+    [Key]
+    public int Id { get; set; }
 
-        [Required]
-        public string OrganizationName { get; set; }
+    [Required]
+    public string OrganizationName { get; set; }
 
-        [Required]
-        public string Working { get; set; }
-        [Required]
-        public string UserId { get; set; }
-        public ICollection<Employee> Employees { get; set; }
-        [ForeignKey("UserId")]
-        public virtual ApplicationUser User { get; set; }
-    }
+    [Required]
+    public string Working { get; set; }
+
+    [Required]
+    public ICollection<Employee> Employees { get; set; } = new List<Employee>();
+
+    public ICollection<ProjectManager> ProjectManagers { get; set; } = new List<ProjectManager>();
+    public Owner Owners { get; set; }
 }

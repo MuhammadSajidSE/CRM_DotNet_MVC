@@ -1,0 +1,106 @@
+﻿
+<div class="container-fluid min-vh-100 p-0">
+    <div class="row g-0 min-vh-100">
+        <!-- Sidebar -->
+        <nav class="col-12 col-md-3 col-lg-2 bg-dark text-white p-3 d-flex flex-column">
+            <h5 class="text-center mb-4">Employee</h5>
+
+            <ul class="nav nav-pills flex-column gap-2 mb-auto">
+                <li class="nav-item">
+                    <button class="nav-link active w-100 text-start" id="EmployeeTask">Employee Task</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="EmployeeProfile">Profile</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="EmployeeAttendence">Attendence</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link w-100 text-start" id="EmployeeSalary">Salary</button>
+                </li>
+            </ul>
+
+            <!-- Logout Button at the bottom -->
+            <div class="mt-auto text-center">
+                <button id="logoutBtn" class="btn btn-danger w-100">Logout</button>
+            </div>
+        </nav>
+
+        <!-- Main content -->
+        <main class="col-12 col-md-9 col-lg-10 bg-light p-4">
+            <div id="EmployeeBody" class="w-100 h-100"></div>
+        </main>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        EmployeeTask();
+    });
+
+    $(document).on("click", "#EmployeeTask", function (e) {
+        e.preventDefault();
+        setActive(this);
+        EmployeeTask();
+    });
+
+    $(document).on("click", "#EmployeeProfile", function (e) {
+        e.preventDefault();
+        setActive(this);
+        EmployeeProfile();
+    });
+
+    $(document).on("click", "#EmployeeAttendence", function (e) {
+        e.preventDefault();
+        setActive(this);
+        EmployeeAttendence();
+    });
+        $(document).on("click", "#EmployeeSalary", function (e) {
+        e.preventDefault();
+        setActive(this);
+        EmployeeSalary();
+    });
+    function setActive(btn) {
+        $(".nav-link").removeClass("active");
+        $(btn).addClass("active");
+    }
+
+    function EmployeeTask() {
+        loadData("/Employee/EmployeeTask");
+    }
+
+    function EmployeeProfile() {
+        loadData("/Employee/EmployeeProfile");
+    }
+
+    function EmployeeAttendence() {
+        loadData("/Employee/EmployeeAttendence");
+    }
+        function EmployeeSalary() {
+        loadData("/Employee/EmployeeSalary");
+    }
+    function loadData(url) {
+        $.ajax({
+            url: url,
+            type: "GET",
+            success: function (data) {
+                $("#EmployeeBody").html(data);
+            }
+        });
+    }
+
+    $(document).on("click", "#logoutBtn", function (e) {
+        e.preventDefault();
+        loadLogin()
+    });
+
+    function loadLogin() {
+        $.ajax({
+            url: "/Account/Login",
+            type: "GET",
+            success: function (data) {
+                $("#mainContainer").html(data);
+            }
+        });
+    }
+</script>
